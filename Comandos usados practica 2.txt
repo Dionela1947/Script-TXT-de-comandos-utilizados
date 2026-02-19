@@ -1,0 +1,29 @@
+-ip a
+
+-nmcli connection show
+
+-sudo nmcli connection modify enp0s3 ipv4.method auto
+
+-sudo nmcli connection up enp0s3
+
+-sudo nmcli connection modify enp0s3 ipv4.addresses 192.168.100.48/24 ipv4.gateway 192.168.100.1 ipv4.dns 8.8.8.8,8.8.4.4 ipv4.method manual
+
+-sudo nmcli connection down enp0s3
+-sudo nmcli connection up enp0s3
+
+-sudo nmcli connection modify enp0s3 ipv4.dns 8.8.8.8,8.8.4.4
+
+-sudo nmcli connection up enp0s3
+
+cat /etc/resolv.conf
+
+-ping google.com 
+
+:salir con= ctrl + C
+
+ 
+-sudo vi /etc/sysconfig/network-scripts/.
+
+:salir con= :q!
+
+-sudo nmtui

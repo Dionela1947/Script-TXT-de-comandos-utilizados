@@ -1,0 +1,19 @@
+-sudo useradd Dionela
+
+-sudo usermod -aG wheel Dionela
+
+-groups Dionela
+
+-sudo groupadd guest
+
+-getent group guest
+
+-sudo useradd user1
+
+-sudo usermod -aG guest user1
+
+-groups user1
+
+-sudo userdel user1
+
+-sudo groupdel guest
